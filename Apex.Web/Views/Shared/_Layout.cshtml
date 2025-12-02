@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Apex</title>
+
+    <!-- Remove Bootstrap if you're using Tailwind -->
+    @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
+
+    <!-- Add Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <!-- Render Styles section if defined -->
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body class="bg-background text-foreground">
+    <!-- Remove the default navbar and use your custom one -->
+    <header class="bg-card border-b border-border">
+        <nav class="container mx-auto px-4 sm:px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a class="text-2xl font-bold text-primary" asp-controller="Home" asp-action="Index">APEX</a>
+
+                <div class="hidden md:flex space-x-8">
+                    <a class="nav-link hover:text-primary transition-colors" asp-controller="Home" asp-action="Index">Home</a>
+                    <a class="nav-link hover:text-primary transition-colors" asp-controller="Products" asp-action="Index">Products</a>
+                    <a class="nav-link hover:text-primary transition-colors" asp-controller="Services" asp-action="Index">Services</a>
+                    <a class="nav-link hover:text-primary transition-colors" asp-controller="Contact" asp-action="Index">Contact</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <a href="@Url.Action("Index", "Products")" class="btn btn-primary">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Remove the container div and let each page control its own layout -->
+    @RenderBody()
+
+    <footer class="bg-card border-t border-border py-12">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="text-center">
+                <h3 class="text-xl font-bold mb-4">APEX</h3>
+                <p class="text-muted-foreground mb-4">Premium Automotive Protection & Detailing</p>
+                <p class="text-sm text-muted-foreground">
+                    &copy; 2025 Apex - Premium Automotive Services. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.0/cdn.min.js" defer></script>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

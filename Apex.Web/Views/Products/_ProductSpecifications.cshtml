@@ -1,0 +1,18 @@
+﻿@model IDictionary<string,string>
+
+@if (Model != null && Model.Any())
+{
+    <div class="grid gap-4 md:grid-cols-2 max-w-3xl">
+        @foreach (var kv in Model)
+        {
+            <div class="flex justify-between py-3 border-b">
+                <span class="font-medium">@kv.Key</span>
+                <span class="text-muted-foreground">@kv.Value</span>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p class="text-muted-foreground">No specifications available.</p>
+}

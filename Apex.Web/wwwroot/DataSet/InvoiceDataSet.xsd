@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="InvoiceDataSet" targetNamespace="http://tempuri.org/InvoiceDataSet.xsd" xmlns:mstns="http://tempuri.org/InvoiceDataSet.xsd" xmlns="http://tempuri.org/InvoiceDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="InvoiceDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="InvoiceDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="InvoiceDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="InvoiceDS" msprop:Generator_RowEvHandlerName="InvoiceDSRowChangeEventHandler" msprop:Generator_RowDeletedName="InvoiceDSRowDeleted" msprop:Generator_RowDeletingName="InvoiceDSRowDeleting" msprop:Generator_RowEvArgName="InvoiceDSRowChangeEvent" msprop:Generator_TablePropName="InvoiceDS" msprop:Generator_RowChangedName="InvoiceDSRowChanged" msprop:Generator_UserTableName="InvoiceDS" msprop:Generator_RowChangingName="InvoiceDSRowChanging" msprop:Generator_RowClassName="InvoiceDSRow" msprop:Generator_TableClassName="InvoiceDSDataTable" msprop:Generator_TableVarName="tableInvoiceDS">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_UserColumnName="ProductName" msprop:Generator_ColumnVarNameInTable="columnProductName" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:string" minOccurs="0" />
+              <xs:element name="UnitPrice" msprop:Generator_ColumnPropNameInTable="UnitPriceColumn" msprop:Generator_ColumnPropNameInRow="UnitPrice" msprop:Generator_UserColumnName="UnitPrice" msprop:Generator_ColumnVarNameInTable="columnUnitPrice" type="xs:string" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_UserColumnName="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="InvoiceParameters" msprop:Generator_RowEvHandlerName="InvoiceParametersRowChangeEventHandler" msprop:Generator_RowDeletedName="InvoiceParametersRowDeleted" msprop:Generator_RowDeletingName="InvoiceParametersRowDeleting" msprop:Generator_RowEvArgName="InvoiceParametersRowChangeEvent" msprop:Generator_TablePropName="InvoiceParameters" msprop:Generator_RowChangedName="InvoiceParametersRowChanged" msprop:Generator_UserTableName="InvoiceParameters" msprop:Generator_RowChangingName="InvoiceParametersRowChanging" msprop:Generator_RowClassName="InvoiceParametersRow" msprop:Generator_TableClassName="InvoiceParametersDataTable" msprop:Generator_TableVarName="tableInvoiceParameters">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="InvoiceNumber" msprop:Generator_ColumnPropNameInTable="InvoiceNumberColumn" msprop:Generator_ColumnPropNameInRow="InvoiceNumber" msprop:Generator_UserColumnName="InvoiceNumber" msprop:Generator_ColumnVarNameInTable="columnInvoiceNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="InvoiceDate" msprop:Generator_ColumnPropNameInTable="InvoiceDateColumn" msprop:Generator_ColumnPropNameInRow="InvoiceDate" msprop:Generator_UserColumnName="InvoiceDate" msprop:Generator_ColumnVarNameInTable="columnInvoiceDate" type="xs:string" minOccurs="0" />
+              <xs:element name="CompanyName" msprop:Generator_ColumnPropNameInTable="CompanyNameColumn" msprop:Generator_ColumnPropNameInRow="CompanyName" msprop:Generator_UserColumnName="CompanyName" msprop:Generator_ColumnVarNameInTable="columnCompanyName" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalAmount" msprop:Generator_ColumnPropNameInTable="TotalAmountColumn" msprop:Generator_ColumnPropNameInRow="TotalAmount" msprop:Generator_UserColumnName="TotalAmount" msprop:Generator_ColumnVarNameInTable="columnTotalAmount" type="xs:string" minOccurs="0" />
+              <xs:element name="Location" msprop:Generator_ColumnPropNameInTable="LocationColumn" msprop:Generator_ColumnPropNameInRow="Location" msprop:Generator_UserColumnName="Location" msprop:Generator_ColumnVarNameInTable="columnLocation" type="xs:string" minOccurs="0" />
+              <xs:element name="VATNumber" msprop:Generator_ColumnPropNameInTable="VATNumberColumn" msprop:Generator_ColumnPropNameInRow="VATNumber" msprop:Generator_UserColumnName="VATNumber" msprop:Generator_ColumnVarNameInTable="columnVATNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="VatValue" msprop:Generator_ColumnPropNameInTable="VatValueColumn" msprop:Generator_ColumnPropNameInRow="VatValue" msprop:Generator_UserColumnName="VatValue" msprop:Generator_ColumnVarNameInTable="columnVatValue" type="xs:string" minOccurs="0" />
+              <xs:element name="QrCode" msprop:Generator_ColumnPropNameInRow="QrCode" msprop:Generator_ColumnPropNameInTable="QrCodeColumn" msprop:Generator_ColumnVarNameInTable="columnQrCode" msprop:Generator_UserColumnName="QrCode" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,17 @@
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Service.deps.json
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Service.dll
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Service.pdb
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Core.dll
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Data.dll
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Core.pdb
+E:\ApexSite\Apex\Apex.Service\bin\Debug\net8.0\Apex.Data.pdb
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.csproj.AssemblyReference.cache
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.GeneratedMSBuildEditorConfig.editorconfig
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.AssemblyInfoInputs.cache
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.AssemblyInfo.cs
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.csproj.CoreCompileInputs.cache
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Ser.C946D02E.Up2Date
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.dll
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\refint\Apex.Service.dll
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\Apex.Service.pdb
+E:\ApexSite\Apex\Apex.Service\obj\Debug\net8.0\ref\Apex.Service.dll

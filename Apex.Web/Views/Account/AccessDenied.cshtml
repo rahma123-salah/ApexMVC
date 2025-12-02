@@ -1,0 +1,23 @@
+﻿@using Apex.Web.Infrastructure;
+@{
+    ViewData["Title"] = Html.Localize("Access Denied");
+}
+
+<h1>@Html.Localize("Access Denied") !</h1>
+
+<h5>@Html.Localize("You are not authorized to access. Possible reasons:")</h5>
+<ul>
+    <li><h6>@Html.Localize("You do not have the required roles with your current user")</h6></li>
+    <li><h6>@Html.Localize("Your subscription has been deactivated or it has expired")</h6></li>
+</ul>
+<h6>@Html.Localize("Please contact support for more info.")</h6>
+
+<form asp-action="Logout" method="post" id="form"
+      style="font-size: 13px;padding-top: 20px;">
+    @Html.AntiForgeryToken()
+    <a href="javascript:void(0)"
+       class="btn btn-default"
+       onclick="document.getElementById('form').submit()">
+        @Html.Localize("Sign Out")
+    </a>
+</form>

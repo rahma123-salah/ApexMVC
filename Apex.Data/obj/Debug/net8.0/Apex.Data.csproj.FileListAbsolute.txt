@@ -1,0 +1,17 @@
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Data.deps.json
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Data.runtimeconfig.json
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Data.dll
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Data.pdb
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Core.dll
+E:\ApexSite\Apex\Apex.Data\bin\Debug\net8.0\Apex.Core.pdb
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.csproj.AssemblyReference.cache
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.AssemblyInfoInputs.cache
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.AssemblyInfo.cs
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.csproj.CoreCompileInputs.cache
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.csproj.Up2Date
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.dll
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\refint\Apex.Data.dll
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.pdb
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\Apex.Data.genruntimeconfig.cache
+E:\ApexSite\Apex\Apex.Data\obj\Debug\net8.0\ref\Apex.Data.dll

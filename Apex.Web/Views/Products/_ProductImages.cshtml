@@ -1,0 +1,19 @@
+﻿@model List<Apex.Web.ViewModel.Products.ImageViewModel>
+
+<div class="space-y-4">
+    <div class="relative aspect-square overflow-hidden rounded-lg bg-muted">
+        <img src="@(Model.FirstOrDefault()?.Url ?? "/placeholder.svg")" alt="@(Model.FirstOrDefault()?.Alt ?? "product")" class="object-cover w-full h-full" />
+    </div>
+
+    @if (Model.Count > 1)
+    {
+        <div class="grid grid-cols-3 gap-4">
+            @for (int i = 1; i < Model.Count; i++)
+            {
+                <div class="relative aspect-square overflow-hidden rounded-lg bg-muted">
+                    <img src="@Model[i].Url" alt="@Model[i].Alt" class="object-cover w-full h-full" />
+                </div>
+            }
+        </div>
+    }
+</div>

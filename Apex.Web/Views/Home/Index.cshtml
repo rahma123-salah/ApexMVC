@@ -1,0 +1,191 @@
+﻿@{
+    ViewData["Title"] = "Apex - Premium Automotive Protection & Detailing";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<main class="flex-1">
+    <!-- Hero Section with parallax car background -->
+    <section class="hero-section relative overflow-hidden bg-background py-24 sm:py-32 md:py-48 px-4 sm:px-6">
+        <div id="parallax-bg" class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-background/60">
+            <img src="~/images/luxury-sports-car-with-red-accents-being-detailed.jpg"
+                 alt="Car detailing"
+                 id="parallax-img"
+                 class="h-full w-full object-cover opacity-40" />
+        </div>
+
+        <div id="hero-content" class="container relative z-10 opacity-0 translate-y-10">
+            <div class="mx-auto max-w-4xl text-center px-4">
+                <div class="mb-6">
+                    <span class="text-sm font-semibold tracking-widest uppercase text-muted-foreground">
+                        Premium Automotive Protection
+                    </span>
+                    <div class="mx-auto mt-2 h-0.5 w-20 bg-primary animate-fade-in" />
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-6 text-white">
+                    Apex - Car Detailing,
+                    <br />
+                    Shop & Repair
+                </h1>
+
+                <p class="text-base sm:text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto px-4">
+                    Professional car detailing, paint protection film, and automotive services with premium quality and verified authenticity.
+                </p>
+
+                <a href="@Url.Action("Index", "Products")"
+                   class="btn btn-primary btn-lg hover-scale px-6 sm:px-8 py-3">
+                    Shop Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16 sm:py-20 md:py-32 bg-card px-6">
+        <div class="container">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <div class="service-card bg-secondary p-6 sm:p-8 text-center group">
+                    <div class="service-icon-wrapper inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-primary mb-4 sm:mb-6">
+                        <svg class="h-7 w-7 sm:h-8 sm:w-8 text-primary-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2 sm:mb-3">Paint Protection</h3>
+                    <p class="text-xs sm:text-sm text-muted-foreground">
+                        Premium paint protection film with lifetime warranty and verified authenticity
+                    </p>
+                </div>
+
+                <div class="service-card bg-secondary p-6 sm:p-8 text-center group" style="animation-delay: 0.15s;">
+                    <div class="service-icon-wrapper inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-primary mb-4 sm:mb-6">
+                        <svg class="h-7 w-7 sm:h-8 sm:w-8 text-primary-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2 sm:mb-3">Detail Services</h3>
+                    <p class="text-xs sm:text-sm text-muted-foreground">
+                        Professional interior and exterior detailing for showroom-quality results
+                    </p>
+                </div>
+
+                <div class="service-card bg-secondary p-6 sm:p-8 text-center group" style="animation-delay: 0.3s;">
+                    <div class="service-icon-wrapper inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-primary mb-4 sm:mb-6">
+                        <svg class="h-7 w-7 sm:h-8 sm:w-8 text-primary-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2 sm:mb-3">Quick Service</h3>
+                    <p class="text-xs sm:text-sm text-muted-foreground">
+                        Fast turnaround times without compromising quality or attention to detail
+                    </p>
+                </div>
+
+                <div class="service-card bg-secondary p-6 sm:p-8 text-center group" style="animation-delay: 0.45s;">
+                    <div class="service-icon-wrapper inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-primary mb-4 sm:mb-6">
+                        <svg class="h-7 w-7 sm:h-8 sm:w-8 text-primary-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2 sm:mb-3">Certified Pros</h3>
+                    <p class="text-xs sm:text-sm text-muted-foreground">
+                        Work with certified professionals backed by years of experience
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 sm:py-20 md:py-32 px-6">
+        <div class="container">
+            <div class="grid md:grid-cols-2 gap-8 sm:gap-12 items-center">
+                <div class="order-2 md:order-1 fade-in-left" id="why-choose-image">
+                    <img src="~/images/professional-car-detailing-close-up-luxury-vehicle.jpg"
+                         alt="Professional detailing"
+                         class="rounded-sm w-full hover-scale-img" />
+                </div>
+                <div class="order-1 md:order-2">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Why Choose Apex?</h2>
+                    <p class="text-muted-foreground mb-6 sm:mb-8 text-base sm:text-lg">
+                        We combine cutting-edge technology with expert craftsmanship to deliver unmatched automotive care and
+                        protection solutions.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3 group">
+                            <svg class="h-6 w-6 text-primary flex-shrink-0 mt-1 check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <div>
+                                <h4 class="font-bold mb-1">Premium Quality Materials</h4>
+                                <p class="text-sm text-muted-foreground">
+                                    Only the finest products from trusted manufacturers
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 group">
+                            <svg class="h-6 w-6 text-primary flex-shrink-0 mt-1 check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <div>
+                                <h4 class="font-bold mb-1">Experienced Technicians</h4>
+                                <p class="text-sm text-muted-foreground">Certified professionals with extensive training</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 group">
+                            <svg class="h-6 w-6 text-primary flex-shrink-0 mt-1 check-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <div>
+                                <h4 class="font-bold mb-1">Lifetime Warranty</h4>
+                                <p class="text-sm text-muted-foreground">Comprehensive protection backed by our guarantee</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 mt-6 sm:mt-8">
+                        <a href="@Url.Action("Index", "Products")" class="btn btn-primary btn-lg hover-scale">
+                            Book Now
+                        </a>
+                        <a href="@Url.Action("Index", "Contact")" class="btn btn-outline btn-lg hover-scale">
+                            Contact Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 sm:py-20 md:py-32 bg-primary text-primary-foreground px-6">
+        <div class="container">
+            <div class="mx-auto max-w-3xl text-center cta-content">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">
+                    Ready to Transform Your Vehicle?
+                </h2>
+                <p class="text-base sm:text-lg mb-6 sm:mb-8 opacity-90">
+                    Book an appointment today and experience the Apex difference. Professional service, premium results,
+                    guaranteed satisfaction.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="@Url.Action("Index", "Products")" class="btn btn-secondary btn-lg hover-scale">
+                        Book Now
+                    </a>
+                    <a href="@Url.Action("Index", "Contact")" class="btn btn-outline-light btn-lg hover-scale">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script src="~/js/home-animations.js"></script>
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/home.css" />
+}

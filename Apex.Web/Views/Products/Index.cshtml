@@ -1,0 +1,305 @@
+﻿@model Apex.Web.ViewModel.Products.ProductsIndexViewModel
+@{
+    ViewData["Title"] = "Products";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="flex min-h-screen flex-col">
+    <main class="flex-1">
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-b from-gray-50 to-white py-16 md:py-24 px-6">
+            <div class="container mx-auto">
+                <div class="max-w-3xl mx-auto text-center mb-12 animate-fade-in-up">
+                    <h1 class="font-serif text-4xl md:text-6xl font-bold mb-6 text-gray-900">@ViewData["Title"]</h1>
+                    <p class="text-lg text-gray-600">Browse our product categories and choose your kit.</p>
+                </div>
+
+                <!-- Vehicle Selector -->
+                <div class="max-w-4xl mx-auto">
+                    <div class="bg-white rounded-lg shadow-sm p-6 md:p-8 border border-gray-200">
+                        <h3 class="text-xl font-bold mb-6 text-center text-gray-800">Select Your Vehicle</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                            <select class="border border-gray-300 rounded-md px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                                <option value="">Year</option>
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+                                <option value="2022">2022</option>
+                                <option value="2021">2021</option>
+                                <option value="2020">2020</option>
+                            </select>
+                            <select class="border border-gray-300 rounded-md px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                                <option value="">Make</option>
+                                <option value="tesla">Tesla</option>
+                                <option value="bmw">BMW</option>
+                                <option value="mercedes">Mercedes</option>
+                                <option value="porsche">Porsche</option>
+                                <option value="audi">Audi</option>
+                            </select>
+                            <select class="border border-gray-300 rounded-md px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                                <option value="">Model</option>
+                                <option value="model3">Model 3</option>
+                                <option value="modely">Model Y</option>
+                                <option value="models">Model S</option>
+                                <option value="m3">M3</option>
+                                <option value="m5">M5</option>
+                            </select>
+                            <button class="bg-primary text-white rounded-md px-6 py-3 font-bold hover:bg-primary-dark transition-colors">
+                                Find Products
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories with Tabs -->
+        <section class="py-20 md:py-28 px-6">
+            <div class="container mx-auto">
+                <!-- Category Tabs -->
+                <div class="mb-16">
+                    <div class="flex flex-wrap justify-center gap-2 mb-8">
+                        <button onclick="showCategory('ppf')"
+                                class="category-tab px-6 py-3 rounded-lg font-medium transition-all bg-primary text-white"
+                                data-category="ppf">
+                            Paint Protection Film (PPF)
+                        </button>
+                        <button onclick="showCategory('tint')"
+                                class="category-tab px-6 py-3 rounded-lg font-medium transition-all bg-gray-100 text-gray-800 hover:bg-gray-200"
+                                data-category="tint">
+                            Window Tint
+                        </button>
+                        <button onclick="showCategory('ceramic')"
+                                class="category-tab px-6 py-3 rounded-lg font-medium transition-all bg-gray-100 text-gray-800 hover:bg-gray-200"
+                                data-category="ceramic">
+                            Ceramic Coating
+                        </button>
+                        <button onclick="showCategory('safety')"
+                                class="category-tab px-6 py-3 rounded-lg font-medium transition-all bg-gray-100 text-gray-800 hover:bg-gray-200"
+                                data-category="safety">
+                            Safety Guard
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PPF Category (Default visible) -->
+                <div id="category-ppf" class="category-section space-y-8">
+                    <div class="text-center mb-12 animate-fade-in-up">
+                        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-gray-900">Paint Protection Film (PPF)</h2>
+                        <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                            Premium paint protection film to keep your vehicle looking new with self-healing technology and 10-year warranty.
+                        </p>
+                    </div>
+
+                    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                        @{
+                            var ppfProducts = Model.Products.Where(p =>
+                            p.Category != null &&
+                            (p.Category.ToString().Contains("PPF", StringComparison.OrdinalIgnoreCase) ||
+                            p.Category.ToString().Contains("Paint", StringComparison.OrdinalIgnoreCase))).ToList();
+                        }
+
+                        @if (ppfProducts.Any())
+                        {
+                            @foreach (var p in ppfProducts)
+                            {
+                                <div class="animate-fade-in-up">
+                                    @await Html.PartialAsync("_ProductCard", p)
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-span-3 text-center py-12">
+                                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-6">
+                                    <i class="fas fa-car text-gray-400 text-xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-700">No PPF Products Available</h3>
+                                <p class="text-gray-500">Check back soon for our latest PPF products.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Window Tint Category (Hidden by default) -->
+                <div id="category-tint" class="category-section hidden space-y-8">
+                    <div class="text-center mb-12 animate-fade-in-up">
+                        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-gray-900">Window Tint</h2>
+                        <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                            High-quality window tinting for privacy, UV protection, and heat reduction with lifetime warranty.
+                        </p>
+                    </div>
+
+                    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                        @{
+                            var tintProducts = Model.Products.Where(p =>
+                            p.Category != null &&
+                            p.Category.ToString().Contains("Tint", StringComparison.OrdinalIgnoreCase)).ToList();
+                        }
+
+                        @if (tintProducts.Any())
+                        {
+                            @foreach (var p in tintProducts)
+                            {
+                                <div class="animate-fade-in-up">
+                                    @await Html.PartialAsync("_ProductCard", p)
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-span-3 text-center py-12">
+                                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-6">
+                                    <i class="fas fa-car text-gray-400 text-xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-700">No Window Tint Products Available</h3>
+                                <p class="text-gray-500">Check back soon for our latest window tint products.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Ceramic Coating Category (Hidden by default) -->
+                <div id="category-ceramic" class="category-section hidden space-y-8">
+                    <div class="text-center mb-12 animate-fade-in-up">
+                        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-gray-900">Ceramic Coating</h2>
+                        <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                            Advanced ceramic coatings for ultimate protection, shine, and hydrophobic properties.
+                        </p>
+                    </div>
+
+                    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                        @{
+                            var ceramicProducts = Model.Products.Where(p =>
+                            p.Category != null &&
+                            p.Category.ToString().Contains("Ceramic", StringComparison.OrdinalIgnoreCase)).ToList();
+                        }
+
+                        @if (ceramicProducts.Any())
+                        {
+                            @foreach (var p in ceramicProducts)
+                            {
+                                <div class="animate-fade-in-up">
+                                    @await Html.PartialAsync("_ProductCard", p)
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-span-3 text-center py-12">
+                                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-6">
+                                    <i class="fas fa-car text-gray-400 text-xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-700">No Ceramic Coating Products Available</h3>
+                                <p class="text-gray-500">Check back soon for our latest ceramic coating products.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Safety Guard Category (Hidden by default) -->
+                <div id="category-safety" class="category-section hidden space-y-8">
+                    <div class="text-center mb-12 animate-fade-in-up">
+                        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-gray-900">Safety Guard</h2>
+                        <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                            Protective films and guards for maximum safety and impact resistance.
+                        </p>
+                    </div>
+
+                    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                        @{
+                            var safetyProducts = Model.Products.Where(p =>
+                            p.Category != null &&
+                            p.Category.ToString().Contains("Safety", StringComparison.OrdinalIgnoreCase)).ToList();
+                        }
+
+                        @if (safetyProducts.Any())
+                        {
+                            @foreach (var p in safetyProducts)
+                            {
+                                <div class="animate-fade-in-up">
+                                    @await Html.PartialAsync("_ProductCard", p)
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-span-3 text-center py-12">
+                                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-6">
+                                    <i class="fas fa-car text-gray-400 text-xl"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-700">No Safety Guard Products Available</h3>
+                                <p class="text-gray-500">Check back soon for our latest safety guard products.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- No Products Message -->
+                @if (!Model.Products.Any())
+                {
+                    <div class="text-center py-16">
+                        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-6">
+                            <i class="fas fa-car text-gray-400 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-700">No Products Available</h3>
+                        <p class="text-gray-500">Check back soon for our latest products.</p>
+                    </div>
+                }
+            </div>
+        </section>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        // Category tab switching
+        function showCategory(category) {
+            // Hide all category sections
+            document.querySelectorAll('.category-section').forEach(section => {
+                section.classList.add('hidden');
+            });
+
+            // Show selected category
+            const selectedSection = document.getElementById(`category-${category}`);
+            if (selectedSection) {
+                selectedSection.classList.remove('hidden');
+            }
+
+            // Update active tab
+            document.querySelectorAll('.category-tab').forEach(tab => {
+                tab.classList.remove('bg-primary', 'text-white');
+                tab.classList.add('bg-gray-100', 'text-gray-800', 'hover:bg-gray-200');
+                if (tab.dataset.category === category) {
+                    tab.classList.remove('bg-gray-100', 'text-gray-800', 'hover:bg-gray-200');
+                    tab.classList.add('bg-primary', 'text-white');
+                }
+            });
+
+            // Scroll to products section
+            window.scrollTo({
+                top: selectedSection.offsetTop - 100,
+                behavior: 'smooth'
+            });
+        }
+
+        // Vehicle selector functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Vehicle selector submit
+            const findProductsBtn = document.querySelector('.bg-primary');
+            if (findProductsBtn) {
+                findProductsBtn.addEventListener('click', function() {
+                    const year = document.querySelectorAll('select')[0].value;
+                    const make = document.querySelectorAll('select')[1].value;
+                    const model = document.querySelectorAll('select')[2].value;
+
+                    if (year && make && model) {
+                        alert(`Finding products for ${year} ${make} ${model}...`);
+                        // Here you would typically make an AJAX call or redirect
+                    } else {
+                        alert('Please select Year, Make, and Model');
+                    }
+                });
+            }
+        });
+    </script>
+}

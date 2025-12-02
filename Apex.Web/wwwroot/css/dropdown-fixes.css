@@ -1,0 +1,31 @@
+﻿/* Control dropdown width and text handling for all dropdowns */
+.form-control {
+    max-width: 100%;
+}
+
+/* Style for all dropdown options */
+select.form-control option {
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Custom select styling with text truncation */
+.custom-select-container {
+    position: relative;
+    width: 100%;
+}
+
+    .custom-select-container select {
+        width: 100%;
+    }
+
+/* Ensure modal dropdowns don't break layout */
+.modal-content {
+    overflow: hidden;
+}
+
+.modal-body {
+    overflow-x: hidden;
+}
